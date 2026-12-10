@@ -1,0 +1,10 @@
+streamlit
+groq
+python-dotenv
+sentence-transformers
+numpy
+pypdf
+python-docx
+python-pptx
+openpyxl
+pandas
